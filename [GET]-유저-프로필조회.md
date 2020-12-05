@@ -1,21 +1,22 @@
-# [GET] 유저 프로필조회
+# 유저 프로필조회
 
 메소드 | 경로 | 설명
 -- | -- | --
 GET | /users/:id/profile | 유저 프로필 조회
 
-### RequestHeader
+## RequestHeader
 
 ```jsx
 Content-Type: application/json
 ```
-### RequestQuery
+## RequestQuery
 
 key | 설명 | 타입 | 비고
 -- | -- | -- | --
 id | 유저 인덱스 | number | params
 
-### Resoponse - **성공**
+## Response 
+### Success
 
 ```json
 {
