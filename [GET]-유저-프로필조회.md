@@ -4,18 +4,18 @@
 -- | -- | --
 GET | /users/:id/profile | 유저 프로필 조회
 
-### 요청헤더
+### RequestHeader
 
 ```jsx
 Content-Type: application/json
 ```
-### 요청쿼리
+### RequestQuery
 
 key | 설명 | 타입 | 비고
 -- | -- | -- | --
 id | 유저 인덱스 | number | params
 
-### **성공**
+### Resoponse - **성공**
 
 ```json
 {
