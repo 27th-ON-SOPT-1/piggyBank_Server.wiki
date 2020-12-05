@@ -19,6 +19,7 @@ id | 상품 인덱스 | number | params
 
 ### body
 key | 설명 | 타입
+-- | -- | -- 
 data | 결과데이터  | Array 
 id | 상품 인덱스 | number 
 productName | 상품 이름 | String
