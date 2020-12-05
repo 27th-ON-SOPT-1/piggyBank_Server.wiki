@@ -5,12 +5,12 @@
 GET | /users/:id | 유저 자산 조회 
 
 ## Request
-###Header
+### Header
 
 ```jsx
 Content-Type: application/json
 ```
-### RequestQuery
+### Query
 
 key | 설명 | 타입 | 비고
 -- | -- | -- | --
