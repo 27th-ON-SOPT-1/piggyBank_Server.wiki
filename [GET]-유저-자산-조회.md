@@ -15,7 +15,8 @@ key | 설명 | 타입 | 비고
 -- | -- | -- | --
 id | 유저 인덱스 | number | params
 
-## Response - Success
+## Response 
+### Success
 
 ```json
 {
