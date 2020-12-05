@@ -4,18 +4,19 @@
 -- | -- | --
 GET | /products/ | 추천상품 조회
 
-### 요청헤더
+## RequestHeader
 
 ```jsx
 Content-Type: application/json
 ```
-### 요청쿼리
+## RequestQuery
 
 key | 설명 | 타입 | 비고
 -- | -- | -- | --
 id | 상품 인덱스 | number | params
 
-### **성공**
+## Response 
+### Success
 
 ```json
 {
