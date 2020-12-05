@@ -4,12 +4,13 @@
 -- | -- | --
 GET | /users/:id | 유저 자산 조회 
 
-## RequestHeader
+## Request
+###Header
 
 ```jsx
 Content-Type: application/json
 ```
-## RequestQuery
+### RequestQuery
 
 key | 설명 | 타입 | 비고
 -- | -- | -- | --
