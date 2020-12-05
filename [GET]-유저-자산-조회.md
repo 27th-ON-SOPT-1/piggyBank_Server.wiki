@@ -16,6 +16,16 @@ key | 설명 | 타입 | 비고
 id | 유저 인덱스 | number | params
 
 ## Response 
+### body
+key | 설명 | 타입
+-- | -- | -- 
+id | 유저 인덱스  | number 
+username | 유저 이름 | String
+profilePictureUrl | 유저 프로필 이미지 주소 | String 
+Banks | 결과데이터  | Array
+bankName | 은행이름 | String
+balance | 금액 | number
+
 ### Success
 
 ```json
